@@ -8,10 +8,9 @@ class AssetEd:
         self.chck: QCheckBox = self.dialog.findChild(QCheckBox, 'active')
         self.chck.setChecked(True)
 
-    @staticmethod
-    def exec():
-        dlg = AssetEd()
-        dlg.dialog.exec()
+def exec():
+    dlg = AssetEd()
+    dlg.dialog.exec()
 
 # ....
 

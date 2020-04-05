@@ -8,13 +8,13 @@ class AssetEd:
         self.chck: QCheckBox = self.dialog.findChild(QCheckBox, 'active')
         self.chck.setChecked(True)
 
-def exec():
+def asset_ed_exec():
     dlg = AssetEd()
     dlg.dialog.exec()
 
 # ....
 
 asset_new: QPushButton = window.findChild(QPushButton, 'asset_new')
-asset_new.clicked.connect(AssetEd.exec)
+asset_new.clicked.connect(asset_ed_exec)
 
 ```

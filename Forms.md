@@ -24,6 +24,24 @@ As a list is complex component build with a model and a menu you should create n
 
 In QtCreator you should set: `ContexMenuPolicy: ActionsContextMenu`.
 
+### Model
+Direct model for SQL Table with CRUD possibilities:
+
+```python
+db = QSqlDatabase.addDatabase("QSQLITE")
+db.setDatabaseName("db.sqlite")
+if not db.open():
+    print("Cannot open the database")
+    exit(1)
+
+self.asset_model = QSqlTableModel(db=db)
+self.asset_model.setTable("asset")
+self.asset_model.setEditStrategy(QSqlTableModel.OnFieldChange)
+# model.setEditStrategy(QSqlTableModel.OnRowChange)
+# model.setEditStrategy(QSqlTableModel.OnManualSubmit)
+self.asset_model.select() # refresh data in the model
+```
+
 **Menu**
 - [Custom menu](https://stackoverflow.com/a/4839906/2689040)
 - [Action menu](https://wiki.python.org/moin/PyQt/Handling%20context%20menus)

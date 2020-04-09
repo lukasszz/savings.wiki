@@ -1,0 +1,2 @@
+## PyCharm QtCreator - opening .ui files
+You need to add the appropriate binary in File | Settings | Tools | External Tools, after that right click on *.ui file in the Project tool window and select External Tools > this binary. 

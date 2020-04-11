@@ -30,8 +30,11 @@ for a in assets:
     model.appendRow(item)
 
 comob.setModel(model)
-
-
+```
+set current value:
+```python
+cidx = dlg.asset.findData(id_)
+dlg.asset.setCurrentIndex(cidx)
 ```
 
 ## Lists

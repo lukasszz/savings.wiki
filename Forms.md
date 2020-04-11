@@ -19,6 +19,21 @@ asset_new.clicked.connect(asset_ed_exec)
 
 ```
 
+## ComboBox 
+QCombox can have value nad label:
+```python
+model = QStandardItemModel()
+for a in assets:
+    item = QStandardItem()
+    item.setData(a.id, Qt.UserRole)
+    item.setData(a.name, Qt.DisplayRole)
+    model.appendRow(item)
+
+comob.setModel(model)
+
+
+```
+
 ## Lists
 As a list is complex component build with a model and a menu you should create new class in form .py file.
 

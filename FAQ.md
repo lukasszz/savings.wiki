@@ -1,0 +1,1 @@
+- How to handle numbers in QTableView (formating, loading, saving)?

@@ -1,16 +1,23 @@
 ## Extending designer .ui form with dedicated class
+
+```bash
+pyside2-uic form/BudgetEd.ui  > form/BudgetEdUi.py
+```
+
 Each form is stored in its own class file eg.: `AssedEd.py`
 ```python
-class AssetEd:
-    def __init__(self):
-        super().__init__()
-        self.dialog = QUiLoader().load("form/asset_ed.ui")
-        self.chck: QCheckBox = self.dialog.findChild(QCheckBox, 'active')
-        self.chck.setChecked(True)
+class BudgetEd(QDialog, Ui_Dialog):
 
-def asset_ed_exec():
-    dlg = AssetEd()
-    dlg.dialog.exec()
+    def __init__(self, obj_id=None, *args, **kwargs):
+
+        super(BudgetEd, self).__init__(*args, **kwargs)
+        self.setupUi(self)
+
+# ...
+    def act_new(self):
+        dlg = BudgetEd()
+        dlg.exec()
+        self.model.load_data()
 
 # ....
 

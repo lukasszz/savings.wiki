@@ -1,3 +1,9 @@
+## fbs
+`src/build/settings/base.json`
+```
+"hidden_imports": ["PySide2.QtXml"]
+```
+
 In fedora system there is a problem in generating and further installing the rpm. Installing the rpm gives the error:
 
 Modify: `savings2/venv/lib/python3.7/site-packages/fbs/installer/linux.py`

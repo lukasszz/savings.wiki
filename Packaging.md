@@ -1,3 +1,13 @@
+## pyInstaller
+
+## Preapartion
+1. First run to create .spec: `pyinstaller savings.py`
+2. add "hidden_imports": ["PySide2.QtXml"] to spec file.
+
+
+## Next builds
+`pyinstaller savings.spec`
+
 ## fbs
 `src/build/settings/base.json`
 ```

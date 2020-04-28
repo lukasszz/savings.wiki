@@ -1,12 +1,18 @@
-## pyInstaller
+## pyInstaller + fpm
 
-## Preapartion
+### Preapartion
 1. First run to create .spec: `pyinstaller savings.py`
 2. add "hidden_imports": ["PySide2.QtXml"] to spec file.
+3. mkdir target (for the rpm)
+
+### Builds 
+1. build executable for current platfrom `pyinstaller savings.spec`
+2. rpm
+```bash 
+(venv) [lukasz@rademenes savings]$ fpm -s dir --log error --rpm-rpmbuild-define "_build_id_links none" -C dist -n savings -v 0.0.0 --vendor lukasszz -t rpm -p /home/lukasz/workspace/savings/target/Savings.rpm
+```
 
 
-## Next builds
-`pyinstaller savings.spec`
 
 ## fbs
 `src/build/settings/base.json`

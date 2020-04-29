@@ -7,9 +7,11 @@
 
 ### Builds 
 1. build executable for current platfrom `pyinstaller savings.spec`
+2. mv dist/savings dist/opt/savings
+2. cp db.sqlite dist/opt/savings
 2. rpm
 ```bash 
-(venv) [lukasz@rademenes savings]$ fpm -s dir --log error --rpm-rpmbuild-define "_build_id_links none" -C dist -n savings -v 0.0.0 --vendor lukasszz -t rpm -p /home/lukasz/workspace/savings/target/Savings.rpm
+(venv) [lukasz@rademenes savings]$ fpm -s dir --log error --rpm-rpmbuild-define "_build_id_links none" -C dist -n savings -v 0.0.0 --vendor lukasszz -t rpm -p /home/lukasz/workspace/savings/target/savings.rpm
 ```
 
 

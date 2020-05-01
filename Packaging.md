@@ -14,11 +14,12 @@
 ```
 
 ### Builds Windows
+Install Inno setup
 (once there were problems so I recreated venv and install requirements without package version specyfied)
 
 1. `savings>pyinstaller savings.spec`
 2. The result is in dist/ 
-3. dir /s /b dist\savings > nsis_file_list.txt
+3. Open and compile `windows-setup-inno.iss`
 
 ## fbs
 `src/build/settings/base.json`

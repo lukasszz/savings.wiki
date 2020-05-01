@@ -5,7 +5,7 @@
 2. add "hidden_imports": ["PySide2.QtXml"] to spec file.
 3. mkdir target (for the rpm)
 
-### Builds 
+### Builds Linux
 1. build executable for current platfrom `pyinstaller savings.spec`
 2. mv dist/savings dist/opt/savings
 2. cp db.sqlite dist/opt/savings
@@ -14,7 +14,10 @@
 (venv) [lukasz@rademenes savings]$ fpm -s dir --log error --rpm-rpmbuild-define "_build_id_links none" -C dist -n savings -v 0.0.0 --vendor lukasszz -t rpm -p /home/lukasz/workspace/savings/target/savings.rpm
 ```
 
+### Builds Windows
+(once there were problems so I recreated venv and install requirements without package version specyfied)
 
+1. `savings>pyinstaller savings.spec`
 
 ## fbs
 `src/build/settings/base.json`

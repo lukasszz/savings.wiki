@@ -18,6 +18,7 @@
 
 1. `savings>pyinstaller savings.spec`
 2. The result is in dist/ 
+3. dir /s /b dist\savings > nsis_file_list.txt
 
 ## fbs
 `src/build/settings/base.json`

@@ -30,6 +30,8 @@ cd build
 Install Inno setup
 (once there were problems so I recreated venv and install requirements without package version specyfied)
 
-1. `savings>pyinstaller savings.spec`
+0. `cd build`
+1. `pyinstaller savings.spec`
 2. The result is in dist/ 
 3. Open and compile `windows-setup-inno.iss`
+4. Result is in target

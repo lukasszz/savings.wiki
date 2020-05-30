@@ -1,4 +1,9 @@
 ## General information about build procedure
+
+Command-line scripts for building binaries and installers:
+- build/linux_rpm_build.sh
+- build/windows_exe_build.bat
+
 It uses:
 - pyInstaller
 - fpm (for linux rpm)

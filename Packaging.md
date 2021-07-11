@@ -25,6 +25,13 @@ https://github.com/jordansissel/fpm/issues/1503
 
 
 ## Linux
+
+Install tools (Fedora):
+```bash
+dnf install ruby-devel gcc make rpm-build libffi-devel
+gem install --no-document fpm
+```
+
 Requires to checkout whole project and create `venv` in the project root.
 ```bash
 cd build
